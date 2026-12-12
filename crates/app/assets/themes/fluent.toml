@@ -1,0 +1,121 @@
+# Fluent: Windows 11 Modern Fluent Design System for Master Download Manager.
+# Soft rounded corners, acrylic surfaces, Windows 11 accent colors, and modern controls.
+
+name = "Fluent"
+icon-set = "metro"
+icons = "mono"
+
+[controls]
+field-focus = "ring"
+check = "fluent"
+button = "fluent"
+progress = "bar"
+scroll = "overlay"
+caption = "system"
+
+[sizes]
+radius = 8
+"radius.part" = 4
+"radius.check" = 4
+"radius.flyout" = 8
+"radius.menu-item" = 6
+"radius.popup" = 8
+"radius.egui" = 6
+"list.row" = 32
+"list.header" = 30
+
+[seeds.light]
+background = "#f4f6fb"
+surface = "#ffffff"
+header = "#eef2f8"
+text = "#161a23"
+accent = "#3b82f6"
+selection = "#e0ebff"
+error = "#d93025"
+warning = "#b45309"
+success = "#0f9d58"
+
+[seeds.dark]
+background = "#131722"
+surface = "#1b2131"
+header = "#161b29"
+text = "#f3f6fc"
+accent = "#38bdf8"
+selection = "#1f2e4d"
+error = "#fb7185"
+warning = "#fbbf24"
+success = "#4ade80"
+
+[light]
+button = "#f5f7fb"
+"button.border" = "#d2dae6"
+"button.bottom" = "#c7d0df"
+"button.hot" = "#edf1f8"
+"button.pressed" = "#e2e8f3"
+"button.default.border" = "#4f6eff"
+"button.default.bottom" = "#6b50ff"
+"button.accent" = "#2563eb"
+"button.accent.hot" = "#1d4ed8"
+"button.accent.pressed" = "#1e40af"
+"button.accent.bottom" = "#1e3a8a"
+"button.accent.text" = "#ffffff"
+"button.accent.text.pressed" = "#e6f0fa"
+"progress.bar" = "#22b8ff"
+"meter.track" = "#e4e9f2"
+"meter.edge" = "#cfd7e6"
+"scroll.track" = "#f4f6fb"
+"scroll.corner" = "#f4f6fb"
+"scroll.thumb" = "#b4bfd1"
+"scroll.thumb.hot" = "#8d9bb2"
+"scroll.thumb.pressed" = "#68768f"
+caption = "#eaf0f8"
+"caption.text" = "#161a23"
+"caption.text.inactive" = "#646e7d"
+"caption.hot" = "#00000010"
+"caption.pressed" = "#0000001c"
+"toolbar.line" = "#dce3ef"
+"toolbar.line.light" = "#f4f6fb"
+"toolbar.hot" = "#e4ebf5"
+"toolbar.hot.faint" = "#eef2f9"
+"toolbar.pressed" = "#d9e2f0"
+"toolbar.hot.edge" = "#cfd8e7"
+"toolbar.hot.border" = "#00000000"
+"toolbar.split.shadow" = "#dce3ef"
+"toolbar.split.light" = "#f4f6fb"
+
+[dark]
+button = "#1f263a"
+"button.border" = "#2f3852"
+"button.bottom" = "#29324a"
+"button.hot" = "#283148"
+"button.pressed" = "#1a2030"
+"button.default.border" = "#38bdf8"
+"button.default.bottom" = "#7c5cff"
+"button.accent" = "#2563eb"
+"button.accent.hot" = "#3b82f6"
+"button.accent.pressed" = "#1d4ed8"
+"button.accent.bottom" = "#1e40af"
+"button.accent.text" = "#ffffff"
+"button.accent.text.pressed" = "#e6f0fa"
+"progress.bar" = "#38bdf8"
+"meter.track" = "#222a3f"
+"meter.edge" = "#313c57"
+"scroll.track" = "#131722"
+"scroll.corner" = "#131722"
+"scroll.thumb" = "#3d4a69"
+"scroll.thumb.hot" = "#55668f"
+"scroll.thumb.pressed" = "#7185b5"
+caption = "#161b29"
+"caption.text" = "#f3f6fc"
+"caption.text.inactive" = "#8896b0"
+"caption.hot" = "#ffffff18"
+"caption.pressed" = "#ffffff10"
+"toolbar.line" = "#242c42"
+"toolbar.line.light" = "#161b29"
+"toolbar.hot" = "#21283c"
+"toolbar.hot.faint" = "#1b2131"
+"toolbar.pressed" = "#171c2b"
+"toolbar.hot.edge" = "#303b57"
+"toolbar.hot.border" = "#00000000"
+"toolbar.split.shadow" = "#242c42"
+"toolbar.split.light" = "#161b29"
